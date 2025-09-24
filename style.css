@@ -1,4 +1,4 @@
-*{
+* {
     margin: 0;
     padding: 0;
     font-family: 'Poppins', sans-serif;
@@ -7,6 +7,7 @@
 
 html {
     scroll-behavior: smooth;
+    text-align: justify;
 }
 
 body {
@@ -23,9 +24,14 @@ body {
     background-position: right;
 }
 
+#main-container {
+    padding: 0 10% !important;
+    margin-top: 1% !important;
+}
+
 .container {
     padding: 10px 10%;
-
+    margin-top: 10%;
 }
 
 nav {
@@ -84,24 +90,7 @@ nav ul li a:hover::after {
 /* <!-- -----------About---------- --> */
 
 #about {
-    padding: 80px 0;
     color: #ababab;
-}
-
-.row {
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-}
-
-.about-col-1 {
-    flex-basis: 35%;
-}
-
-.about-col-1 img {
-    width: 100%;
-    border-radius: 15px;
-
 }
 
 .about-col-2 {
@@ -181,7 +170,7 @@ nav ul li a:hover::after {
     font-size: 13px;
     font-weight: 300;
     border-radius: 10px;
-    transition: background 0.5s, transform 0.5s;   
+    transition: background 0.5s, transform 0.5s;
 }
 
 .services-list div i {
@@ -237,7 +226,7 @@ nav ul li a:hover::after {
 .layer {
     width: 100%;
     height: 0;
-    background: linear-gradient(rgba(0,0,0,0.5), #BB2701);
+    background: linear-gradient(rgba(0, 0, 0, 0.5), #BB2701);
     border-radius: 10px;
     position: absolute;
     left: 0;
@@ -275,7 +264,7 @@ nav ul li a:hover::after {
     transform: scale(1.1);
 }
 
-.work:hover .layer{
+.work:hover .layer {
     height: 100%;
 }
 
@@ -297,8 +286,20 @@ nav ul li a:hover::after {
 
 /* ----contact------- */
 
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
 .contact-left {
     flex-basis: 35%;
+}
+
+.contact-left p a {
+    color: #fff;
+    text-decoration: none;
 }
 
 .contact-right {
@@ -315,7 +316,7 @@ nav ul li a:hover::after {
     font-size: 25px;
 }
 
-.social-icons{
+.social-icons {
     margin-top: 30px;
 }
 
@@ -328,7 +329,7 @@ nav ul li a:hover::after {
     transition: transform 0.5s;
 }
 
-.social-icons a:hover{
+.social-icons a:hover {
     color: #BB2701;
     transform: translateY(-5px);
 }
@@ -343,7 +344,8 @@ nav ul li a:hover::after {
 
 }
 
-form input, form textarea {
+form input,
+form textarea {
     width: 100%;
     border: 0;
     outline: none;
@@ -362,7 +364,7 @@ form btn2 {
     cursor: pointer;
 }
 
-.copyright{
+.copyright {
     width: 100%;
     text-align: center;
     padding: 25px 0;
@@ -377,13 +379,14 @@ nav .fas {
     display: none;
 }
 
-@media only screen and (max-width: 600px){
-    #header{
+@media only screen and (max-width: 600px) {
+    #header {
         background-image: url(img-personal1.png);
+        background-position: 20% 100%;
     }
 
     .header-text {
-        margin-top: 100%;
+        margin-top: 20%;
         font-size: 16px;
     }
 
@@ -392,11 +395,12 @@ nav .fas {
     }
 
     nav .fas {
-    display: block;
-    font-size: 25px;
+        display: block;
+        font-size: 25px;
     }
+
     nav ul {
-        background: #BB2701;
+        background: #000;
         position: fixed;
         top: 0;
         right: -200px;
@@ -418,11 +422,13 @@ nav .fas {
         left: 25px;
         cursor: pointer;
     }
+
     .sub-title {
         font-size: 40px;
     }
 
-    .about-col-1, .about-col-2 {
+    .about-col-1,
+    .about-col-2 {
         flex-basis: 100%;
     }
 
@@ -439,7 +445,8 @@ nav .fas {
         margin-right: 20px;
     }
 
-    .contact-right, .contact-left {
+    .contact-right,
+    .contact-left {
         flex-basis: 100%;
     }
 

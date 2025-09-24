@@ -1,349 +1,301 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio</title>
-    <link rel="stylesheet" href="style.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
-    />
-  </head>
-  <body>
-    <div id="header">
-      <div class="container">
-        <nav>
-          <img src="Logo.png" class="logo" />
-          <ul id="sidemenu">
-            <li><a href="#header">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#portfolio">Portfolio</a></li>
-            <li><a href="#contact">Contact</a></li>
-            <i class="fas fa-solid fa-xmark" onclick="closemenu()"></i>
-          </ul>
-          <i class="fas fa-solid fa-bars" onclick="openmenu()"></i>
-        </nav>
-        <div class="header-text">
-          <p>Frontend Developer</p>
-          <h1>Hi, I'm <span>Syed Talha Ali</span><br />From Pakistan</h1>
-        </div>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" />
+</head>
+
+<body>
+  <div id="header">
+    <div class="container" id="main-container">
+      <nav>
+        <img src="Logo.png" class="logo" />
+        <ul id="sidemenu">
+          <li><a href="#header">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <i class="fas fa-solid fa-xmark" onclick="closemenu()"></i>
+        </ul>
+        <i class="fas fa-solid fa-bars" onclick="openmenu()"></i>
+      </nav>
+      <div class="header-text">
+        <p>Frontend Developer</p>
+        <h1>Hi, I'm <span>Syed Talha Ali</span><br />From Pakistan</h1>
       </div>
+
     </div>
+  </div>
 
-    <!-- -----------About---------- -->
+  <!-- -----------About---------- -->
 
-    <div id="about">
-      <div class="container">
-        <div class="row">
-          <!-- <div class="about-col-1">
-            <img src="abcqqq.PNG" />
-          </div> -->
-          <div class="about-col-2">
-            <h1 class="sub-title">About Me</h1>
-            <p>
-              I’m a passionate Frontend Developer skilled in crafting
-              responsive, user-friendly websites and web applications. With a
-              strong foundation in HTML, CSS, JavaScript, and modern frameworks
-              like React, I bring designs to life with clean, efficient code. I
-              focus on creating seamless user experiences, optimizing
-              performance, and building pixel-perfect interfaces.
+  <div id="about">
+    <div class="container">
+      <div class="row">
+        <div class="about-col-2">
+          <h1 class="sub-title">About Me</h1>
+          <p>
+            I’m a passionate Frontend Developer skilled in crafting
+            responsive, user-friendly websites and web applications. With a
+            strong foundation in HTML, CSS, JavaScript, and modern frameworks
+            like React, I bring designs to life with clean, efficient code. I
+            focus on creating seamless user experiences, optimizing
+            performance, and building pixel-perfect interfaces.
+          </p>
+
+          <div class="tab-titles">
+            <p class="tab-links active-link" onclick="opentab('skills')">
+              Skills
             </p>
-
-            <div class="tab-titles">
-              <p class="tab-links active-link" onclick="opentab('skills')">
-                Skills
-              </p>
-              <p class="tab-links" onclick="opentab('experience')">
-                Experience
-              </p>
-              <p class="tab-links" onclick="opentab('education')">Education</p>
-            </div>
-            <div class="tab-contents active-tab" id="skills">
-              <ul>
-                <li>
-                  <span>Frontend Development</span><br />I’m a passionate Strong
-                  foundation in HTML, CSS, JavaScript, and modern frameworks
-                  like React.
-                </li>
-                <li>
-                  <span>Graphic Designing</span><br />Creative graphic designer
-                  passionate about crafting visually striking and impactful
-                  designs.
-                </li>
-                <li><span>Illustration</span><br /></li>
-                <li><span>Animation</span><br /></li>
-              </ul>
-            </div>
-            <div class="tab-contents" id="experience">
-              <ul>
-                <li>
-                  <span>2025 - Present</span><br />Frontend Developer & Graphic
-                  Designer as Freelancer
-                </li>
-                <li>
-                  <span>2021 - 2024</span><br />IT Administrator at Shah Medical
-                  Center
-                </li>
-                <li>
-                  <span>2017 - 2020</span><br />IT Support Officer at Burque
-                  Corporation (Pvt.) Ltd.
-                </li>
-              </ul>
-            </div>
-            <div class="tab-contents" id="education">
-              <ul>
-                <li><span>2025</span><br />ACCP AI at Aptech</li>
-                <li>
-                  <span>2016</span><br />BS in Telecommunication from Sir Syed
-                  University of Engineering & Technology
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- -------------services------------ -->
-
-    <div id="services">
-      <div class="container">
-        <h1 class="sub-title">My Services</h1>
-        <div class="services-list">
-          <div>
-            <i class="fa-solid fa-code"></i>
-            <h2>Web Development</h2>
-            <p>
-              I design and develop responsive, high-performance websites
-              tailored to your brand. From sleek front-end interfaces to
-              powerful back-end systems, I deliver seamless digital experiences.
-              My web solutions focus on speed, security, and scalability to help
-              your business grow online.
+            <p class="tab-links" onclick="opentab('experience')">
+              Experience
             </p>
-            <a href="#">Learn more</a>
+            <p class="tab-links" onclick="opentab('education')">Education</p>
           </div>
-          <div>
-            <i class="fa-solid fa-crop-simple"></i>
-            <h2>Graphic Designing</h2>
-            <p>
-              I create stunning, brand-focused designs that capture attention
-              and inspire action. From logos and branding to social media and
-              marketing visuals, I make your brand unforgettable. My designs
-              blend creativity with strategy to deliver impactful, lasting
-              impressions.
-            </p>
-            <a href="#">Learn more</a>
+          <div class="tab-contents active-tab" id="skills">
+            <ul>
+              <li>
+                <span>Frontend Development</span><br />I’m a passionate Strong
+                foundation in HTML, CSS, JavaScript, and modern frameworks
+                like React.
+              </li>
+              <li>
+                <span>Graphic Designing</span><br />Creative graphic designer
+                passionate about crafting visually striking and impactful
+                designs.
+              </li>
+              <li><span>Illustration</span><br /></li>
+              <li><span>Animation</span><br /></li>
+            </ul>
           </div>
-          <div>
-            <i class="fa-brands fa-app-store"></i>
-            <h2>Animation & Illustration</h2>
-            <p>
-              I craft engaging animations and illustrations that bring your
-              ideas to life. From explainer videos to custom artwork, I turn
-              concepts into visually captivating stories. My work combines
-              creativity and precision to make your visuals stand out and
-              connect.
-            </p>
-            <a href="#">Learn more</a>
+          <div class="tab-contents" id="experience">
+            <ul>
+              <li>
+                <span>2025 - Present</span><br />Frontend Developer & Graphic
+                Designer as Freelancer
+              </li>
+              <li>
+                <span>2021 - 2024</span><br />IT Administrator at Shah Medical
+                Center
+              </li>
+              <li>
+                <span>2017 - 2020</span><br />IT Support Officer at Burque
+                Corporation (Pvt.) Ltd.
+              </li>
+            </ul>
+          </div>
+          <div class="tab-contents" id="education">
+            <ul>
+              <li><span>2025</span><br />ACCP AI at Aptech</li>
+              <li>
+                <span>2016</span><br />BS in Telecommunication from Sir Syed
+                University of Engineering & Technology
+              </li>
+            </ul>
           </div>
         </div>
       </div>
     </div>
+  </div>
 
-    <!-- --------portfolio--------- -->
+  <!-- -------------services------------ -->
 
-    <div id="portfolio">
-      <div class="container">
-        <h1 class="sub-title">My Work</h1>
-        <div class="work-list">
-          <div class="work">
-            <img src="work-1.png" />
-            <div class="layer">
-              <h3>E-Commerce Website</h3>
-              <!-- <p>
-                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Vitae,
-                sed.
-              </p> -->
-              <a href="#"
-                ><i class="fa-solid fa-arrow-up-right-from-square"></i
-              ></a>
-            </div>
-          </div>
-          <div class="work">
-            <img src="work-2.png" />
-            <div class="layer">
-              <h3>Social Media Post</h3>
-              <!-- <p>
-                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Vitae,
-                sed.
-              </p> -->
-              <a href="#"
-                ><i class="fa-solid fa-arrow-up-right-from-square"></i
-              ></a>
-            </div>
-          </div>
-          <div class="work">
-            <img src="work-3.png" />
-            <div class="layer">
-              <h3>Marketing Banner</h3>
-              <!-- <p>
-                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Vitae,
-                sed.
-              </p> -->
-              <a href="#"
-                ><i class="fa-solid fa-arrow-up-right-from-square"></i
-              ></a>
-            </div>
-          </div>
-          <div class="work">
-            <img src="2.png" />
-            <div class="layer">
-              <h3>Marketing Banner</h3>
-              <!-- <p>
-                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Vitae,
-                sed.
-              </p> -->
-              <a href="#"
-                ><i class="fa-solid fa-arrow-up-right-from-square"></i
-              ></a>
-            </div>
-          </div>
-          <div class="work">
-            <img src="4.png" />
-            <div class="layer">
-              <h3>Marketing Banner</h3>
-              <!-- <p>
-                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Vitae,
-                sed.
-              </p> -->
-              <a href="#"
-                ><i class="fa-solid fa-arrow-up-right-from-square"></i
-              ></a>
-            </div>
-          </div>
-          <div class="work">
-            <img src="6.png" />
-            <div class="layer">
-              <h3>Marketing Banner</h3>
-              <!-- <p>
-                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Vitae,
-                sed.
-              </p> -->
-              <a href="#"
-                ><i class="fa-solid fa-arrow-up-right-from-square"></i
-              ></a>
-            </div>
-          </div>
+  <div id="services">
+    <div class="container">
+      <h1 class="sub-title">My Services</h1>
+      <div class="services-list">
+        <div>
+          <i class="fa-solid fa-code"></i>
+          <h2>Web Development</h2>
+          <p>
+            I design and develop responsive, high-performance websites
+            tailored to your brand. From sleek front-end interfaces to
+            powerful back-end systems, I deliver seamless digital experiences.
+            My web solutions focus on speed, security, and scalability to help
+            your business grow online.
+          </p>
+          <a href="#">Learn more</a>
         </div>
-
-        <a href="#" class="btn">See more</a>
+        <div>
+          <i class="fa-solid fa-crop-simple"></i>
+          <h2>Graphic Designing</h2>
+          <p>
+            I create stunning, brand-focused designs that capture attention
+            and inspire action. From logos and branding to social media and
+            marketing visuals, I make your brand unforgettable. My designs
+            blend creativity with strategy to deliver impactful, lasting
+            impressions.
+          </p>
+          <a href="#">Learn more</a>
+        </div>
+        <div>
+          <i class="fa-brands fa-app-store"></i>
+          <h2>Animation & Illustration</h2>
+          <p>
+            I craft engaging animations and illustrations that bring your
+            ideas to life. From explainer videos to custom artwork, I turn
+            concepts into visually captivating stories. My work combines
+            creativity and precision to make your visuals stand out and
+            connect.
+          </p>
+          <a href="#">Learn more</a>
+        </div>
       </div>
     </div>
+  </div>
 
-    <!-- ------contact------- -->
+  <!-- --------portfolio--------- -->
 
-    <div id="contact">
-      <div class="container">
-        <div class="row">
-          <div class="contact-left">
-            <h1 class="sub-title">Contact Me</h1>
-            <p><i class="fa-solid fa-paper-plane"></i>talhasyed219@gmail.com</p>
-            <p><i class="fa-solid fa-square-phone"></i>+92 333 2991877</p>
-            <div class="social-icons">
-              <a href="https://facebook.com/talha.ali.5473"
-                ><i class="fa-brands fa-facebook"></i
-              ></a>
-              <a href="https://www.instagram.com/sy3d_talha/"
-                ><i class="fa-brands fa-instagram"></i
-              ></a>
-              <a href=""><i class="fa-brands fa-linkedin"></i></a>
-              <a href=""><i class="fa-brands fa-github"></i></a>
-            </div>
-            <a href="Syed Talha Ali - Resume.pdf" download class="btn btn2"
-              >Download CV</a
-            >
+  <div id="portfolio">
+    <div class="container">
+      <h1 class="sub-title">My Work</h1>
+      <div class="work-list">
+        <div class="work">
+          <img src="work-1.png" />
+          <div class="layer">
+            <h3>E-Commerce Website</h3>
+            <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
           </div>
-          <div class="contact-right">
-            <form id="gmailForm">
-              <input
-                type="text"
-                name="Name"
-                placeholder=" Your Name"
-                required
-              />
-              <input
-                type="email"
-                name="Email"
-                placeholder="Your Email"
-                required
-              />
-              <textarea
-                name="Message"
-                rows="6"
-                placeholder="Your Message"
-              ></textarea>
-              <button type="submit" class="btn btn2">Submit</button>
-            </form>
+        </div>
+        <div class="work">
+          <img src="work-2.png" />
+          <div class="layer">
+            <h3>Social Media Post</h3>
+            <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <div class="work">
+          <img src="work-3.png" />
+          <div class="layer">
+            <h3>Marketing Banner</h3>
+            <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <div class="work">
+          <img src="2.png" />
+          <div class="layer">
+            <h3>Marketing Banner</h3>
+            <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <div class="work">
+          <img src="4.png" />
+          <div class="layer">
+            <h3>Social Media Post</h3>
+            <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <div class="work">
+          <img src="6.png" />
+          <div class="layer">
+            <h3>Social Media Post</h3>
+            <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
           </div>
         </div>
       </div>
-      <div class="copyright">
-        <p>Copyright © Syed Talha Ali.</p>
+
+      <a href="#" class="btn">See more</a>
+    </div>
+  </div>
+
+  <!-- ------contact------- -->
+
+  <div id="contact">
+    <div class="container">
+      <div class="row">
+        <div class="contact-left">
+          <h1 class="sub-title">Contact Me</h1>
+          <p><a href="https://mail.google.com/mail/?view=cm&fs=1&to=talhasyed219@gmail.com" target="_blank"><i
+                class="fa-solid fa-paper-plane"></i>talhasyed219@gmail.com</a></p>
+          <p><i class="fa-solid fa-square-phone"></i>+92 333 2991877</p>
+          <div class="social-icons">
+            <a href="https://facebook.com/talha.ali.5473" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.instagram.com/sy3d_talha/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/syed-talha-ali-911457283/" target="_blank"><i
+                class="fa-brands fa-linkedin"></i></a>
+            <a href="https://github.com/Syed-TalhaAli" target="_blank"><i class="fa-brands fa-github"></i></a>
+          </div>
+          <a href="Syed Talha Ali - Resume.pdf" download class="btn btn2">Download CV</a>
+        </div>
+        <div class="contact-right">
+          <form id="gmailForm">
+            <input type="text" name="Name" placeholder=" Your Name" required />
+            <input type="email" name="Email" placeholder="Your Email" required />
+            <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+            <button type="submit" class="btn btn2">Submit</button>
+          </form>
+        </div>
       </div>
     </div>
+    <div class="copyright">
+      <p>Copyright © Syed Talha Ali.</p>
+    </div>
+  </div>
 
-    <script>
-      var tablinks = document.getElementsByClassName("tab-links");
-      var tabcontents = document.getElementsByClassName("tab-contents");
+  <script>
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
 
-      function opentab(tabname) {
-        for (tablink of tablinks) {
-          tablink.classList.remove("active-link");
-        }
-        for (tabcontent of tabcontents) {
-          tabcontent.classList.remove("active-tab");
-        }
-        event.currentTarget.classList.add("active-link");
-        document.getElementById(tabname).classList.add("active-tab");
+    function opentab(tabname) {
+      for (tablink of tablinks) {
+        tablink.classList.remove("active-link");
       }
-    </script>
-
-    <script>
-      var sideMenu = document.getElementById("sidemenu");
-
-      function openmenu() {
-        sideMenu.style.right = "0";
+      for (tabcontent of tabcontents) {
+        tabcontent.classList.remove("active-tab");
       }
-      function closemenu() {
-        sideMenu.style.right = "-200px";
-      }
-    </script>
+      event.currentTarget.classList.add("active-link");
+      document.getElementById(tabname).classList.add("active-tab");
+    }
+  </script>
 
-    <script>
-      const TO_EMAIL = "talhasyed219@gmail.com"; // your target email
+  <script>
+    var sideMenu = document.getElementById("sidemenu");
 
-      document
-        .getElementById("gmailForm")
-        .addEventListener("submit", function (e) {
-          e.preventDefault();
+    function openmenu() {
+      sideMenu.style.right = "0";
+    }
+    function closemenu() {
+      sideMenu.style.right = "-200px";
+    }
 
-          const name = this.Name.value.trim();
-          const email = this.Email.value.trim();
-          const message = this.Message.value.trim();
+    // Close sidebar when any link is clicked
+    var menuLinks = sideMenu.getElementsByTagName("a");
+    for (var i = 0; i < menuLinks.length; i++) {
+      menuLinks[i].addEventListener("click", function () {
+        closemenu();
+      });
+    }
+  </script>
 
-          const subject = `Message from ${name}`;
-          const body = `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`;
+  <script>
+    const TO_EMAIL = "talhasyed219@gmail.com";
 
-          const gmailURL =
-            `https://mail.google.com/mail/?view=cm&fs=1&tf=1` +
-            `&to=${encodeURIComponent(TO_EMAIL)}` +
-            `&su=${encodeURIComponent(subject)}` +
-            `&body=${encodeURIComponent(body)}`;
+    document
+      .getElementById("gmailForm")
+      .addEventListener("submit", function (e) {
+        e.preventDefault();
 
-          window.open(gmailURL, "_blank");
-        });
-    </script>
-  </body>
+        const name = this.Name.value.trim();
+        const email = this.Email.value.trim();
+        const message = this.Message.value.trim();
+
+        const subject = `Message from ${name}`;
+        const body = `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`;
+
+        const gmailURL =
+          `https://mail.google.com/mail/?view=cm&fs=1&tf=1` +
+          `&to=${encodeURIComponent(TO_EMAIL)}` +
+          `&su=${encodeURIComponent(subject)}` +
+          `&body=${encodeURIComponent(body)}`;
+
+        window.open(gmailURL, "_blank");
+      });
+  </script>
+</body>
+
 </html>
